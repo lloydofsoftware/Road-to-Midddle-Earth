@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><meta name="theme-color" content="#10130f">
+<title>Road to Middle Earth — A Tolkien Journey</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Cinzel+Decorative:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root{--bg:#10130f;--panel:#191e17;--panel2:#20271d;--line:#343d2c;--gold:#c8a86a;--gold2:#e1c58b;--text:#eee9dc;--muted:#a5a18f;--green:#879b69;--red:#b67b62;--shadow:0 20px 60px #0007}*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:radial-gradient(ellipse at 50% -8%,#263120 0%,#182117 38%,#10150f 74%,#0d100c 100%);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh}.wrap{max-width:1120px;margin:auto;padding:26px 24px 80px}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff18;padding:8px 0 20px}.mark{font:600 13px Cinzel,serif;letter-spacing:.22em;color:var(--gold)}.top small{color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-size:10px}.hero{text-align:center;padding:70px 10px 36px;position:relative}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.32em;color:var(--gold);margin-bottom:18px}.hero h1{font:700 clamp(40px,8vw,82px)/.98 'Cinzel Decorative',serif;letter-spacing:.025em;margin:0;text-shadow:0 5px 35px #000}.hero h1 span{display:block;color:var(--gold2);font-size:.56em;letter-spacing:.19em;margin-top:17px}.hero p{max-width:620px;margin:24px auto 0;color:#c4c0b1;line-height:1.7;font-size:15px}.ornament{color:var(--gold);letter-spacing:.6em;margin:28px 0 0;font-size:14px}.progress-card{display:grid;grid-template-columns:180px 1fr;gap:26px;align-items:center;width:min(100%,940px);box-sizing:border-box;margin:22px auto 28px;background:linear-gradient(115deg,#20271d,#191e17 58%,#171c15);border:1px solid var(--line);border-radius:8px;padding:22px 25px;box-shadow:-10px 12px 13px -5px rgba(0,0,0,.28)}.progress-ring{width:164px;height:164px;border-radius:50%;display:grid;place-items:center;position:relative;filter:drop-shadow(0 0 8px #c8a86a18)}.progress-ring:before{content:"";position:absolute;inset:12px;border-radius:50%;background:#191e17;border:1px solid #414a34}.progress-ring-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:1;transform:rotate(-90deg)}.progress-ring-svg circle{fill:none;stroke-width:12}.progress-track{stroke:#39432f}.progress-value{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:439.823;stroke-dashoffset:439.823;filter:drop-shadow(0 0 4px rgba(222,190,119,.32));transition:stroke-dashoffset 1.15s cubic-bezier(.22,1,.36,1);will-change:stroke-dashoffset}.ring-copy{position:relative;z-index:2;text-align:center}.ring-copy strong{display:block;font:700 39px Cinzel,serif;color:var(--gold2);line-height:1}.ring-copy span{display:block;color:#969783;font-size:9px;letter-spacing:.24em;text-transform:uppercase;margin-top:9px}.progress-main{min-width:0}.up-next{display:flex;align-items:center;gap:14px;min-height:62px;padding:12px 15px;border:1px solid #414a34;background:linear-gradient(110deg,#2a3022,#22291e);border-radius:5px;margin-bottom:14px}.up-next .eyebrow{font:700 10px 'DM Sans';letter-spacing:.2em;color:var(--gold);margin:0;white-space:nowrap}.up-next strong{font-size:16px;font-weight:700;flex:1;min-width:0}.up-next button{border:1px solid #596345;background:#171c15;color:var(--gold2);border-radius:3px;padding:10px 15px;font-size:11px;white-space:nowrap}.up-next button:hover{background:#343d2c}.progress-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.metric{background:#141912;border:1px solid #343d2c;border-radius:5px;padding:12px 10px;text-align:center;min-width:0}.metric .num{font:700 28px Cinzel,serif;color:var(--gold2);line-height:1.2}.metric .label{font-size:9px;color:#969783;text-transform:uppercase;letter-spacing:.19em;margin-top:6px}.stats{display:none}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:28px 0 16px}.tabs{display:flex;gap:4px;background:#0b0e0b;border:1px solid var(--line);padding:4px;border-radius:5px}.tab,button,.filter{font:600 11px 'DM Sans';letter-spacing:.06em;color:var(--muted);background:transparent;border:1px solid transparent;padding:10px 13px;border-radius:3px;cursor:pointer}.tab.active,.filter.active{background:#39432c;color:#f4e8ca;border-color:#68744a66}.toolbar .spacer{flex:1}.search{background:#141912;border:1px solid var(--line);color:var(--text);padding:11px 13px;border-radius:3px;min-width:190px;outline:none}.search:focus{border-color:var(--gold)}button.action{border-color:var(--line);color:#d6c59f}.button-row{display:flex;gap:8px;flex-wrap:wrap}.button-row button:hover,.tab:hover,.filter:hover{border-color:#8d9a68;color:var(--text)}.control-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 28px}.filters{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;margin:0}.reset-chip{margin-left:auto;border-color:var(--line);color:#d6c59f}.book-only-chip{display:none}.control-row #filters{flex:1}.filter{border-color:#333b2c;padding:8px 11px}.section-title{display:flex;align-items:center;gap:14px;margin:38px 0 15px}.section-title h2{font:500 20px Cinzel,serif;letter-spacing:.06em;margin:0}.section-title .rule{height:1px;background:linear-gradient(90deg,var(--line),transparent);flex:1}.section-title small{font-size:10px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}.item{cursor:pointer;display:grid;grid-template-columns:52px 1fr auto;gap:16px;align-items:center;padding:16px 17px;margin:8px 0;background:linear-gradient(110deg,#1b2119,#171c16);border:1px solid #30392a;border-radius:4px;transition:none}.item:hover{border-color:#78875b}.item.done{opacity:.58}.name{position:relative;display:inline-block}.name:after{content:"";position:absolute;left:0;top:53%;width:100%;height:1.5px;background:#a8b68a;transform:scaleX(0);transform-origin:left center;pointer-events:none}.item.done .name:after{animation:middleEarthStrike .42s cubic-bezier(.2,.75,.25,1) forwards}@keyframes middleEarthStrike{from{transform:scaleX(0)}to{transform:scaleX(1)}}.item{scroll-margin-top:28px}.index{font:500 16px Cinzel,serif;color:#77845d;text-align:center}.type{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}.name{font:500 16px Cinzel,serif;line-height:1.3}.meta{font-size:11px;color:var(--muted);margin-top:5px}.desc{font-size:12px;color:#b7b5a8;line-height:1.5;margin-top:8px;max-width:700px}.duration{font-size:10px;color:var(--muted);white-space:nowrap;margin-top:7px}.check{width:28px;height:28px;border:1px solid #59654a;border-radius:50%;display:flex;align-items:center;justify-content:center;padding:0;line-height:1;text-align:center;color:transparent;background:#11160f;cursor:pointer;font-size:14px;transition:none;flex:0 0 28px}.check:hover{border-color:var(--gold)}.done .check{background:#879b69;color:#11160f;border-color:#879b69}.tag{display:inline-block;border:1px solid #48533a;color:#b8c39c;border-radius:2px;padding:3px 6px;font-size:9px;text-transform:uppercase;letter-spacing:.08em;margin-left:6px}.empty{text-align:center;padding:50px;color:var(--muted)}.note{border:1px solid var(--line);background:#171d16;padding:22px;border-radius:4px;margin-top:35px;color:#bdb9a9;font-size:13px;line-height:1.7}.note h3{font:500 16px Cinzel,serif;color:var(--gold2);margin:0 0 8px}.note a{color:var(--gold2)}footer{text-align:center;color:#777967;font-size:10px;letter-spacing:.1em;margin:45px 0 0;line-height:1.8}.mobilehint{color:var(--muted);font-size:11px;margin-top:9px}.hidden{display:none!important}@media(max-width:700px){.wrap{padding:18px 14px 55px}.hero{padding:55px 5px 28px}.progress-card{grid-template-columns:1fr;gap:18px;padding:18px}.progress-ring{width:142px;height:142px;margin:auto}.progress-ring:before{inset:11px}.ring-copy strong{font-size:34px}.progress-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{padding:11px 7px}.metric .num{font-size:23px}.up-next{gap:9px;padding:11px}.up-next .eyebrow{font-size:8px}.up-next strong{font-size:13px}.up-next button{padding:9px 11px}.toolbar{align-items:stretch}.tabs{width:100%;overflow:auto}.tab{flex:1;white-space:nowrap;padding:10px 8px}.toolbar .spacer{display:none}.search{width:100%;flex:1}.item{grid-template-columns:34px 1fr 28px;gap:10px;padding:13px 11px}.name{font-size:14px}.desc{font-size:11px}.index{font-size:13px}.top small{font-size:9px}.duration{display:none}}
+*{animation:none!important;transition:none!important;scroll-behavior:auto!important}@media(max-width:900px){.control-row{align-items:flex-start}.filters{flex-wrap:wrap}}@media(max-width:560px){.reset-chip{margin-left:0}.control-row{gap:6px}.filters{gap:4px}}\n*{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.tracker-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:nowrap;margin:28px 0 16px}
+.controls-left,.controls-right{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;min-width:0}
+.controls-right{margin-left:auto}
+.tracker-controls .filters{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;margin:0}
+.tracker-controls .filter,.tracker-controls .action{white-space:nowrap}
+
+@media(max-width:760px){.tracker-controls{overflow-x:auto;justify-content:flex-start;padding-bottom:4px}.controls-left,.controls-right{flex-shrink:0}.controls-right{margin-left:auto}}
+*{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+/* Homepage layout: spacious Doomsday-inspired first screen */
+.wrap{max-width:1280px;padding:22px 24px 64px}
+.top{padding:8px 0 16px}
+.hero{padding:40px 10px 26px}
+.hero .eyebrow{margin-bottom:14px;font-size:11px;letter-spacing:.30em}
+.hero h1{font-size:clamp(48px,6.6vw,80px);line-height:.98}
+.hero h1 span{margin-top:12px;font-size:.54em;letter-spacing:.17em}
+.hero p{max-width:700px;margin:18px auto 0;font-size:15px;line-height:1.6}
+.ornament{display:none!important}
+.progress-card{grid-template-columns:164px 1fr;gap:24px;padding:20px 24px;margin:14px 0 18px}
+.progress-ring{width:150px;height:150px}
+.progress-ring:before{inset:12px}
+.ring-copy strong{font-size:38px}
+.up-next{min-height:58px;padding:11px 16px;margin-bottom:12px}
+.progress-metrics{gap:10px}
+.metric{padding:11px 10px}
+.metric .num{font-size:28px}
+.metric .label{font-size:9px;margin-top:5px}
+.tracker-controls{margin:14px 0 18px}
+@media(max-width:700px){
+  .wrap{padding:14px 14px 48px}
+  .hero{padding:34px 5px 22px}
+  .hero h1{font-size:clamp(38px,10vw,62px)}
+  .hero h1 span{font-size:.5em;letter-spacing:.12em}
+  .progress-card{grid-template-columns:1fr;gap:16px;padding:18px}
+  .progress-ring{width:142px;height:142px}
+}
+
+
+/* Landing-page proportions matched to the supplied reference */
+.wrap{max-width:1175px}
+.hero{padding:76px 10px 44px}
+.hero h1{font-size:clamp(44px,8.5vw,86px)}
+.hero h1 span{margin-top:17px}
+.hero p{max-width:850px;margin-top:25px;line-height:1.72;font-size:15px}
+.progress-card{grid-template-columns:190px 1fr;gap:26px;padding:22px 25px;margin:22px 0 28px}
+.progress-ring{width:174px;height:174px}
+.progress-ring:before{inset:12px}
+.ring-copy strong{font-size:39px}
+.up-next{min-height:62px;padding:12px 15px;margin-bottom:14px}
+.progress-metrics{gap:12px}
+.metric{padding:12px 10px}
+.metric .num{font-size:28px}
+.metric .label{font-size:9px;margin-top:6px}
+.tracker-controls{margin:22px 0 16px}
+@media(max-width:700px){
+  .wrap{max-width:100%;padding:18px 14px 48px}
+  .hero{padding:48px 5px 28px}
+  .hero h1{font-size:clamp(38px,11vw,64px)}
+  .hero p{max-width:620px;font-size:14px;line-height:1.6}
+  .progress-card{grid-template-columns:1fr;gap:16px;padding:18px}
+  .progress-ring{width:150px;height:150px}
+}
+
+
+@keyframes middleEarthTickPop{
+  0%{opacity:0;transform:scale(.25) rotate(-35deg)}
+  65%{opacity:1;transform:scale(1.22) rotate(8deg)}
+  100%{opacity:1;transform:scale(1) rotate(0)}
+}
+.check .tick-mark{display:block;line-height:1;opacity:0;transform:scale(.25);transform-origin:center}
+.done .check .tick-mark{opacity:1;transform:scale(1)}
+.done .check .tick-mark{animation:middleEarthTickPop .34s cubic-bezier(.2,.8,.25,1) both!important}
+@media(prefers-reduced-motion:reduce){.done .check .tick-mark{animation:none!important}}
+
+
+@media(max-width:760px){
+  .progress-card{width:100%;grid-template-columns:1fr}
+}
+
+
+/* Keep the progress dashboard centred beneath the hero title */
+.wrap{width:calc(100% - 48px);max-width:1120px;margin-left:auto;margin-right:auto}
+.progress-card{width:min(100%,940px);margin-left:auto!important;margin-right:auto!important;justify-self:center;position:relative;left:0;transform:none}
+@media(max-width:760px){.wrap{width:calc(100% - 28px)}.progress-card{width:100%}}
+
+
+/* Landing page: balanced vertical rhythm; tracker controls start with the list section */
+.hero{padding-top:68px;padding-bottom:48px}
+.hero .eyebrow{margin-bottom:18px}
+.hero h1 span{margin-top:16px}
+.hero p{margin-top:24px;line-height:1.7}
+.progress-card{margin-top:0;margin-bottom:0}
+#road{margin-top:62px}
+#road>.section-title{margin-top:0;margin-bottom:18px}
+#road>.tracker-controls{margin:0 0 24px}
+@media(max-width:700px){
+  .hero{padding-top:48px;padding-bottom:34px}
+  #road{margin-top:44px}
+}
+
+
+/* Completed titles use native text decoration so every wrapped line is crossed out correctly. */
+.item .name:after{display:none!important;content:none!important}
+.item.done .name{
+  text-decoration-line:line-through;
+  text-decoration-color:#a8b68a;
+  text-decoration-thickness:1.5px;
+  text-decoration-skip-ink:none;
+}
+
+
+/* Preserve the existing background colour and allow the subtle grain overlay */
+html,body{background-color:#10130f}
+
+
+/* Place watch-order/filter chips immediately above the On-Screen Adaptations heading */
+#road>.tracker-controls{margin:0 0 22px;max-width:none}
+#road>.section-title{margin-top:0;margin-bottom:18px}
+
+
+/* Extremely subtle film grain: adds texture without looking noisy */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  pointer-events:none;
+  opacity:.05;
+  mix-blend-mode:soft-light;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+
+/* Landing page: intentional spacing and a clear boundary before the tracker */
+.landing-page{display:block}
+.top{padding:8px 0 18px}
+.hero{padding:64px 10px 50px}
+.hero .eyebrow{margin:0 0 18px;line-height:1.5}
+.hero h1{margin:0;line-height:.98}
+.hero h1 span{margin-top:15px}
+.hero p{max-width:780px;margin:22px auto 0;line-height:1.7}
+.progress-card{margin:0 auto!important}
+#road{margin-top:76px}
+#road>.tracker-controls{margin:0 0 22px}
+#road>.section-title{margin:0 0 18px}
+@media(max-width:700px){
+  .top{padding-bottom:14px}
+  .hero{padding:46px 5px 34px}
+  .hero .eyebrow{margin-bottom:15px}
+  .hero h1 span{margin-top:12px}
+  .hero p{margin-top:18px;line-height:1.6}
+  #road{margin-top:48px}
+}
+
+.top{justify-content:center;text-align:center}.top small{display:block;text-align:center}
+</style>
+
+<style id="balanced-title-style">
+.hero h1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
+  font-family: 'Cinzel', 'Cinzel Decorative', serif !important;
+  font-size: clamp(54px, 6.4vw, 94px) !important;
+  font-weight: 700 !important;
+  line-height: .98 !important;
+  letter-spacing: .018em !important;
+  text-align: center;
+  text-wrap: balance;
+}
+.hero h1 .title-top,
+.hero h1 .title-bottom {
+  display: block;
+  font-family: 'Cinzel', 'Cinzel Decorative', serif !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  white-space: nowrap;
+}
+.hero h1 .title-top {
+  font-size: .90em !important;
+  letter-spacing: .035em !important;
+}
+.hero h1 .title-bottom {
+  font-size: 1em !important;
+  letter-spacing: .045em !important;
+  margin-top: .025em !important;
+}
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: clamp(40px, 10.5vw, 62px) !important;
+    line-height: 1 !important;
+  }
+  .hero h1 .title-top {
+    font-size: .88em !important;
+    letter-spacing: .02em !important;
+  }
+  .hero h1 .title-bottom {
+    font-size: .92em !important;
+    letter-spacing: .015em !important;
+  }
+}
+</style>
+
+
+<style id="road-to-white-title-color">
+.hero h1 .title-top {
+  color: #fff !important;
+}
+</style>
+
+
+<style id="optical-title-alignment">
+.hero h1 {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+.hero h1 .title-top,
+.hero h1 .title-bottom {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  transform: none !important;
+}
+.hero h1 .title-top {
+  margin-bottom: 0 !important;
+}
+.hero h1 .title-bottom {
+  margin-top: .025em !important;
+}
+</style>
+
+
+<style id="title-screen-spacing-refinement">
+/* Consistent rhythm across the landing header, title, description and progress panel. */
+.landing-page > .top {
+  padding: 12px 0 10px !important;
+}
+.landing-page > .hero {
+  padding: clamp(30px, 4vw, 48px) 12px 28px !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.landing-page > .hero .eyebrow {
+  margin: 0 0 16px !important;
+  line-height: 1.45 !important;
+}
+.landing-page > .hero h1 {
+  margin: 0 auto !important;
+  padding: 0 !important;
+  line-height: .98 !important;
+}
+.landing-page > .hero h1 .title-top,
+.landing-page > .hero h1 .title-bottom {
+  line-height: 1 !important;
+}
+.landing-page > .hero h1 .title-bottom {
+  margin-top: .025em !important;
+}
+.landing-page > .hero p {
+  max-width: 820px !important;
+  margin: 20px auto 0 !important;
+  line-height: 1.6 !important;
+}
+.landing-page + .progress-card,
+.progress-card {
+  margin-top: 0 !important;
+}
+@media (max-width: 600px) {
+  .landing-page > .top {
+    padding: 10px 0 8px !important;
+  }
+  .landing-page > .hero {
+    padding: 28px 14px 24px !important;
+  }
+  .landing-page > .hero .eyebrow {
+    margin-bottom: 13px !important;
+  }
+  .landing-page > .hero p {
+    margin-top: 16px !important;
+    line-height: 1.55 !important;
+  }
+}
+</style>
+
+</head>
+<body><main class="wrap">
+<section class="landing-page">
+<header class="top"><small>From The Shire to the Lands Beyond</small></header>
+<section class="hero"><h1><span class="title-top">ROAD TO</span><span class="title-bottom">MIDDLE EARTH</span></h1><p>Discover the films and series of Tolkien’s Middle-earth, from its earliest ages to the events that shaped its history. Follow the original release order or explore the stories chronologically, with runtimes and episode counts to guide you. Track your progress and return whenever you're ready to continue your journey.</p></section>
+<section class="progress-card" aria-label="Journey progress">
+<div class="progress-ring" id="progressRing">
+<svg class="progress-ring-svg" viewBox="0 0 164 164" aria-hidden="true">
+  <circle class="progress-track" cx="82" cy="82" r="70"></circle>
+  <circle class="progress-value" id="progressArc" cx="82" cy="82" r="70"></circle>
+</svg>
+<div class="ring-copy"><strong id="percent">0%</strong><span>Complete</span></div></div>
+<div class="progress-main">
+<div class="up-next"><span class="eyebrow">▸ &nbsp; Up next</span><strong id="nextTitle">Your next Middle-earth adventure</strong><button id="nextGo">Go ↓</button></div>
+<div class="progress-metrics">
+<div class="metric"><div class="num" id="watched">0/0</div><div class="label">Completed</div></div>
+<div class="metric"><div class="num" id="remaining">0</div><div class="label">Hours left</div></div>
+<div class="metric"><div class="num" id="left">0</div><div class="label">Still to explore</div></div>
+<div class="metric"><div class="num" id="coreLeft">0</div><div class="label">Core journey left</div></div>
+</div></div></section>
+</section>
+<div class="tracker-controls"><div class="controls-left"><div class="filters" id="sorters"><button class="filter active" data-sort="release">Release Order</button><button class="filter" data-sort="story">In-World Order</button></div><div class="filters" id="filters"><button class="filter" id="showAnime" type="button" aria-pressed="false">Animated Films</button></div></div><div class="controls-right"><button class="action" id="hideDone" type="button" aria-pressed="false">Hide Completed</button><button class="action" id="resetTracker" type="button">Reset</button></div></div>
+<div id="road"></div>
+<section class="note"><h3>How to travel this road</h3><p><b>On screen</b> collects the principal licensed screen adaptations. Choose release order to experience the works as audiences encountered them, or use the in-world order as a story chronology — but remember that adaptations do not share one perfectly consistent continuity.</p><p><b>The books</b> follows a practical reading path through Tolkien's major Middle-earth narratives and selected posthumous works. Christopher Tolkien edited several of these from his father's papers; they are not all novels written and published in final form by J.R.R. Tolkien.</p><p><b>Scope:</b> This is a fan-made guide, not a claim that every item is equally canonical. Upcoming projects are marked as upcoming; optional and historical adaptations are separated from the core journey. Runtime totals are estimates and exclude variable extended editions, reading time and unlisted extras.</p></section>
+<footer>NOT AFFILIATED WITH THE TOLKIEN ESTATE OR ANY FILM / TELEVISION RIGHTS HOLDER.<br>All titles and names belong to their respective owners. A fan-made companion for fellow travellers.
+<br><a class="coffee-link" href="https://buymeacoffee.com/aldrxn" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a></footer>
+</main>
+<script>
+const entries=[
+{id:'rings-power-s1',title:'The Lord of the Rings: The Rings of Power — Season 1',year:'2022',kind:'series',age:'Second Age',order:1,mins:480,episodes:8,essential:false,desc:'As an ancient evil stirs again, Galadriel searches for the rising darkness while the peoples of Middle-earth face growing threats. In Númenor, the Southlands and the Dwarven realms, old alliances are tested as the Second Age moves towards a new turning point.'},
+{id:'rings-power-s2',title:'The Lord of the Rings: The Rings of Power — Season 2',year:'2024',kind:'series',age:'Second Age',order:2,mins:480,episodes:8,essential:false,desc:'With Sauron working from the shadows, the power of the Rings begins to reshape Middle-earth. The Elves struggle to resist his influence, while the Dwarves, Númenóreans and people of the Southlands confront the consequences of his return.'},
+{id:'rings-power-s3',title:'The Lord of the Rings: The Rings of Power — Season 3',year:'2026',kind:'series',age:'Second Age',order:3,mins:480,episodes:8,essential:false,desc:'As war spreads across Middle-earth, Sauron moves closer to his greatest design: the forging of the One Ring. Elves, Dwarves and Men face mounting danger as the Dark Lord gathers power and prepares to bring the lands under his control.'},
+{id:'hobbit77',title:'The Hobbit',year:'1977',kind:'animation',age:'Third Age · c. 2941',order:2,mins:77,desc:'Rankin/Bass animated television adaptation of Bilbo’s unexpected journey.'},
+{id:'lotr78',title:'The Lord of the Rings',year:'1978',kind:'animation',age:'Third Age · War of the Ring',order:3,mins:132,desc:'Ralph Bakshi’s animated adaptation, covering the early part of the Ring story.'},
+{id:'rotk80',title:'The Return of the King',year:'1980',kind:'animation',age:'Third Age · War of the Ring',order:4,mins:98,desc:'Rankin/Bass animated television film. A separate production from Bakshi’s 1978 film.'},
+{id:'hobbit12',title:'The Hobbit: An Unexpected Journey',year:'2012',kind:'film',age:'Third Age · 2941',order:5,mins:169,theatricalMins:169,extendedMins:182,essential:true,desc:'Bilbo Baggins joins Thorin Oakenshield and his company on the quest to reclaim Erebor.'},
+{id:'hobbit13',title:'The Hobbit: The Desolation of Smaug',year:'2013',kind:'film',age:'Third Age · 2941',order:6,mins:161,theatricalMins:161,extendedMins:186,essential:true,desc:'The company reaches the Lonely Mountain, where the dragon Smaug awaits.'},
+{id:'hobbit14',title:'The Hobbit: The Battle of the Five Armies',year:'2014',kind:'film',age:'Third Age · 2941',order:7,mins:144,theatricalMins:144,extendedMins:174,essential:true,desc:'The events around Erebor culminate in a battle that reshapes the North.'},
+{id:'roh',title:'The Lord of the Rings: The War of the Rohirrim',year:'2024',kind:'animation',age:'Third Age · c. 2758',order:8,mins:134,desc:'An animated story of Helm Hammerhand and the history behind Helm’s Deep, based on appendices material.'},
+{id:'fellowship',title:'The Lord of the Rings: The Fellowship of the Ring',year:'2001',kind:'film',age:'Third Age · 3018–3019',order:9,mins:178,theatricalMins:178,extendedMins:208,essential:true,desc:'Frodo inherits the One Ring and sets out from the Shire with a fellowship to destroy it.'},
+{id:'two-towers',title:'The Lord of the Rings: The Two Towers',year:'2002',kind:'film',age:'Third Age · 3019',order:10,mins:179,theatricalMins:179,extendedMins:223,essential:true,desc:'The Fellowship is divided as the war against Sauron spreads across Middle-earth.'},
+{id:'return-king',title:'The Lord of the Rings: The Return of the King',year:'2003',kind:'film',age:'Third Age · 3019',order:11,mins:201,theatricalMins:201,extendedMins:251,essential:true,desc:'The final struggle for Middle-earth and the fate of the Ring.'},
+{id:'hunt-gollum',title:'The Lord of the Rings: The Hunt for Gollum',year:'2027 · upcoming',kind:'film',age:'Third Age · before the Fellowship',order:12,mins:0,desc:'Announced live-action film project. Release and final details may change.',upcoming:true},
+{"id":"book-01","title":"The Hobbit; or, There and Back Again","year":"1937","kind":"book","age":"A. Core Middle-earth narrative","bookSection":"A. Core Middle-earth narrative","order":1,"mins":0,"essential":true,"middleEarth":true,"middleEarthStatus":"Yes","composed":"c. 1929–1936","desc":"Bilbo's adventure; written before The Lord of the Rings."},
+{"id":"book-02","title":"The Fellowship of the Ring","year":"1954","kind":"book","age":"A. Core Middle-earth narrative","bookSection":"A. Core Middle-earth narrative","order":2,"mins":0,"essential":true,"middleEarth":true,"middleEarthStatus":"Yes","composed":"1937–1949 (with later revisions)","desc":"Volume I of The Lord of the Rings."},
+{"id":"book-03","title":"The Two Towers","year":"1954","kind":"book","age":"A. Core Middle-earth narrative","bookSection":"A. Core Middle-earth narrative","order":3,"mins":0,"essential":true,"middleEarth":true,"middleEarthStatus":"Yes","composed":"1937–1949 (with later revisions)","desc":"Volume II of The Lord of the Rings."},
+{"id":"book-04","title":"The Return of the King","year":"1955","kind":"book","age":"A. Core Middle-earth narrative","bookSection":"A. Core Middle-earth narrative","order":4,"mins":0,"essential":true,"middleEarth":true,"middleEarthStatus":"Yes","composed":"1937–1949 (with later revisions)","desc":"Volume III of The Lord of the Rings."},
+{"id":"book-05","title":"The Silmarillion","year":"1977","kind":"book","age":"A. Core Middle-earth narrative","bookSection":"A. Core Middle-earth narrative","order":5,"mins":0,"essential":true,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Mythology begun c. 1916–1917; revised throughout Tolkien's life","desc":"Posthumously edited by Christopher Tolkien; creation, First Age and wider mythology."},
+{"id":"book-06","title":"The Adventures of Tom Bombadil and Other Verses from the Red Book","year":"1962","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":6,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Poems from different periods; several pre-date 1962","desc":"Poetry; includes material framed as belonging to the Red Book tradition."},
+{"id":"book-07","title":"Unfinished Tales of Númenor and Middle-earth","year":"1980","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":7,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Various, chiefly c. 1917–late 1960s","desc":"Unfinished narratives and essays; edited by Christopher Tolkien."},
+{"id":"book-08","title":"The Road Goes Ever On: A Song Cycle","year":"1967","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":8,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Song texts from different periods; book prepared in the 1960s","desc":"Tolkien's words with music by Donald Swann; songbook, not a prose narrative."},
+{"id":"book-09","title":"Bilbo's Last Song","year":"1974 (poster); 1990 (book)","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":9,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"c. 1960s (exact composition date uncertain)","desc":"Poem associated with Bilbo's departure from Middle-earth."},
+{"id":"book-10","title":"The Children of Húrin","year":"2007","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":10,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Story developed from c. 1917; later prose versions revised over decades","desc":"Edited into a continuous book by Christopher Tolkien."},
+{"id":"book-11","title":"The History of the Hobbit: Mr. Baggins","year":"2007","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":11,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Hobbit drafts and notes, c. 1929–1936","desc":"First of John D. Rateliff's two-volume study of the manuscript history."},
+{"id":"book-12","title":"The History of the Hobbit: The Return to Bag-End","year":"2007","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":12,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Hobbit drafts and notes, c. 1929–1936","desc":"Second volume; manuscript history and commentary."},
+{"id":"book-13","title":"Beren and Lúthien","year":"2017","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":13,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Begun c. 1917; many later versions","desc":"Edited by Christopher Tolkien; presents the evolution of the tale, not one newly written novel."},
+{"id":"book-14","title":"The Fall of Gondolin","year":"2018","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":14,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Begun c. 1916–1917; revised in later forms","desc":"Edited by Christopher Tolkien; traces successive versions of the story."},
+{"id":"book-15","title":"The Nature of Middle-earth","year":"2021","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":15,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Mainly late writings, c. 1950s–1970s","desc":"Essays and notes on the peoples, geography, metaphysics and nature of Middle-earth; edited by Carl F. Hostetter."},
+{"id":"book-16","title":"The Fall of Númenor: And Other Tales from the Second Age of Middle-earth","year":"2022","kind":"book","age":"B. Middle-earth: expanded stories and lore","bookSection":"B. Middle-earth: expanded stories and lore","order":16,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Underlying Second Age texts composed across several periods, chiefly c. 1930s–late 1960s","desc":"Edited compilation by Brian Sibley; draws together previously published material."},
+{"id":"book-17","title":"The Book of Lost Tales, Part One","year":"1983","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":17,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"c. 1916–1920s","desc":"Early forms of the mythology."},
+{"id":"book-18","title":"The Book of Lost Tales, Part Two","year":"1984","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":18,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"c. 1916–1920s","desc":"Continuation of the earliest mythological writings."},
+{"id":"book-19","title":"The Lays of Beleriand","year":"1985","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":19,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Mainly c. 1920s–early 1930s","desc":"Long narrative poems, including The Lay of Leithian and The Lay of the Children of Húrin."},
+{"id":"book-20","title":"The Shaping of Middle-earth","year":"1986","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":20,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Mainly c. 1920s–1930s","desc":"Early maps, annals and prose accounts of the mythology."},
+{"id":"book-21","title":"The Lost Road and Other Writings","year":"1987","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":21,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Mainly c. 1930s","desc":"Includes the unfinished time-travel story The Lost Road and legendarium materials."},
+{"id":"book-22","title":"The Return of the Shadow","year":"1988","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":22,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"1937–1949","desc":"Early drafts of The Fellowship of the Ring."},
+{"id":"book-23","title":"The Treason of Isengard","year":"1989","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":23,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"1937–1949","desc":"Draft development of the middle part of The Lord of the Rings."},
+{"id":"book-24","title":"The War of the Ring","year":"1990","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":24,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"1937–1949","desc":"Further drafts of The Lord of the Rings."},
+{"id":"book-25","title":"Sauron Defeated","year":"1992","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":25,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"1937–1949; some later related texts","desc":"Concludes the draft history of The Lord of the Rings and includes other writings."},
+{"id":"book-26","title":"Morgoth's Ring","year":"1993","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":26,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Mainly 1950s–late 1960s","desc":"Later Silmarillion materials and philosophical texts."},
+{"id":"book-27","title":"The War of the Jewels","year":"1994","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":27,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Mainly 1950s–late 1960s","desc":"Later First Age writings and texts concerning Beleriand."},
+{"id":"book-28","title":"The Peoples of Middle-earth","year":"1996","kind":"book","age":"C. The History of Middle-earth — all 12 volumes","bookSection":"C. The History of Middle-earth — all 12 volumes","order":28,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Yes","composed":"Mainly 1950s–1970s","desc":"Later writings, appendices material, linguistic and historical notes."},
+{"id":"book-29","title":"Leaf by Niggle","year":"1945","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":29,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"c. 1938–1939","desc":"Short story; later collected in Tree and Leaf."},
+{"id":"book-30","title":"Farmer Giles of Ham","year":"1949","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":30,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Begun c. 1930s; revised in the 1940s","desc":"Comic medieval fantasy."},
+{"id":"book-31","title":"Smith of Wootton Major","year":"1967","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":31,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"1964–1965","desc":"Standalone fairy tale."},
+{"id":"book-32","title":"Mr. Bliss","year":"1982","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":32,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"c. 1928–1930","desc":"Illustrated children's story; published posthumously."},
+{"id":"book-33","title":"Roverandom","year":"1998","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":33,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"c. 1925","desc":"Children's fantasy story, originally told to Tolkien's children."},
+{"id":"book-34","title":"The Legend of Sigurd and Gudrún","year":"2009","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":34,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Mainly 1920s–1930s (composition dates approximate)","desc":"Two narrative poems based on Norse legend; edited by Christopher Tolkien."},
+{"id":"book-35","title":"The Fall of Arthur","year":"2013","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":35,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Mainly early 1930s; left unfinished","desc":"Alliterative poem; edited by Christopher Tolkien."},
+{"id":"book-36","title":"The Story of Kullervo","year":"2015","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":36,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"c. 1914–1915","desc":"Early prose retelling inspired by the Kalevala; edited by Verlyn Flieger."},
+{"id":"book-37","title":"The Lay of Aotrou and Itroun","year":"2016","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":37,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"1930","desc":"Narrative poem; published with the Corrigan poems."},
+{"id":"book-38","title":"The Homecoming of Beorhtnoth Beorhthelm's Son","year":"1953 (journal); later in collections","kind":"book","age":"D. Other fiction and standalone stories","bookSection":"D. Other fiction and standalone stories","order":38,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Written c. 1945","desc":"Verse drama with an accompanying essay; not a Middle-earth story."},
+{"id":"book-39","title":"A Middle English Vocabulary","year":"1922","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":39,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Compiled for *Fourteenth Century Verse & Prose*, c. 1920–1922","desc":"Academic reference work."},
+{"id":"book-40","title":"Beowulf: The Monsters and the Critics","year":"1937","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":40,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Lecture delivered 1936; written for the lecture","desc":"Landmark scholarly lecture/essay."},
+{"id":"book-41","title":"Songs for the Philologists","year":"1936 (private printing)","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":41,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Contributions composed at different times, mainly 1920s–1930s","desc":"Collaborative booklet with E. V. Gordon and others; not solely Tolkien's book."},
+{"id":"book-42","title":"Tree and Leaf","year":"1964","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":42,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Contains texts written at different times; *Leaf by Niggle* c. 1938–1939; *On Fairy-Stories* developed from 1939 lecture","desc":"Collection of On Fairy-Stories and Leaf by Niggle; later editions may add Mythopoeia."},
+{"id":"book-43","title":"The Tolkien Reader","year":"1966","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":43,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Mixed","composed":"Contains works written across several decades","desc":"Collection including Tree and Leaf, Farmer Giles of Ham, The Adventures of Tom Bombadil and The Homecoming of Beorhtnoth. Includes Middle-earth and non-Middle-earth material."},
+{"id":"book-44","title":"The Father Christmas Letters","year":"1976","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":44,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Letters and illustrations created 1920–1943","desc":"Edited by Baillie Tolkien; letters written to Tolkien's children."},
+{"id":"book-45","title":"Pictures by J.R.R. Tolkien","year":"1979","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":45,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Mixed","composed":"Artwork created across Tolkien's lifetime","desc":"Posthumous art collection; includes Middle-earth illustrations and other artwork."},
+{"id":"book-46","title":"Poems and Stories","year":"1980","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":46,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Mixed","composed":"Poems and stories composed across different periods","desc":"Collection; overlaps with other entries."},
+{"id":"book-47","title":"The Letters of J.R.R. Tolkien","year":"1981","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":47,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Mixed","composed":"Letters written 1914–1973","desc":"Edited by Humphrey Carpenter with Christopher Tolkien; correspondence includes extensive Middle-earth discussion."},
+{"id":"book-48","title":"The Monsters and the Critics and Other Essays","year":"1983","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":48,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Essays/lectures written or delivered across several decades","desc":"Edited by Christopher Tolkien; includes major scholarly essays."},
+{"id":"book-49","title":"Tales from the Perilous Realm","year":"1997","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":49,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Mixed","composed":"Stories written across several decades","desc":"Collection of shorter fiction; includes both Middle-earth-related and unrelated works depending on edition."},
+{"id":"book-50","title":"The Collected Poems of J.R.R. Tolkien","year":"2024","kind":"book","age":"E. Collections, poetry, letters and artwork","bookSection":"E. Collections, poetry, letters and artwork","order":50,"mins":0,"essential":false,"middleEarth":true,"middleEarthStatus":"Mixed","composed":"Poems composed across Tolkien's lifetime","desc":"Three-volume scholarly collection; includes poems connected and unconnected to Middle-earth."},
+{"id":"book-51","title":"Sir Gawain and the Green Knight, Pearl and Sir Orfeo","year":"1975","kind":"book","age":"F. Scholarly translations and medieval literature","bookSection":"F. Scholarly translations and medieval literature","order":51,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Translations made chiefly in the 1920s–1930s; exact dates vary","desc":"Translations edited and published posthumously by Christopher Tolkien."},
+{"id":"book-52","title":"Finn and Hengest","year":"1982","kind":"book","age":"F. Scholarly translations and medieval literature","bookSection":"F. Scholarly translations and medieval literature","order":52,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Scholarly work developed over several decades, mainly mid-20th century","desc":"Edited by Alan Bliss from Tolkien's lectures and notes."},
+{"id":"book-53","title":"The Old English Exodus","year":"1981","kind":"book","age":"F. Scholarly translations and medieval literature","bookSection":"F. Scholarly translations and medieval literature","order":53,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Translation/commentary developed during Tolkien's academic career; exact composition date uncertain","desc":"Scholarly edition, published in The Old English Exodus with commentary by Tolkien."},
+{"id":"book-54","title":"Beowulf: A Translation and Commentary","year":"2014","kind":"book","age":"F. Scholarly translations and medieval literature","bookSection":"F. Scholarly translations and medieval literature","order":54,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Translation mainly 1920s; commentary/notes from later academic work","desc":"Edited by Christopher Tolkien; includes Sellic Spell."},
+{"id":"book-55","title":"A Secret Vice: Tolkien on Invented Languages","year":"2016","kind":"book","age":"F. Scholarly translations and medieval literature","bookSection":"F. Scholarly translations and medieval literature","order":55,"mins":0,"essential":false,"middleEarth":false,"middleEarthStatus":"No","composed":"Essay/lecture material from 1930s, with related writings from other periods","desc":"Edited by Dimitra Fimi and Andrew Higgins."},
+{id:'bbc-radio',title:'The Lord of the Rings (BBC Radio)',year:'1981',kind:'audio',age:'Third Age · War of the Ring',order:36,mins:0,desc:'A celebrated BBC radio dramatization of the complete story, adapted by Brian Sibley and Michael Bakewell.'},
+{id:'hobbit-radio',title:'The Hobbit (BBC Radio)',year:'1968',kind:'audio',age:'Third Age · 2941',order:37,mins:0,desc:'An early radio dramatization of Bilbo’s adventure.'},
+{id:'lotr-musical',title:'The Lord of the Rings (Musical)',year:'2006',kind:'stage',age:'Third Age · War of the Ring',order:38,mins:0,desc:'A large-scale stage musical adaptation that premiered in Toronto before its London production.'},
+{id:'lotro',title:'The Lord of the Rings Online',year:'2007–',kind:'game',age:'Third Age · parallel adventures',order:39,mins:0,desc:'A long-running MMORPG set in Middle-earth, with original quests alongside familiar places and characters.'},
+{id:'battle-middleearth',title:'The Battle for Middle-earth',year:'2004',kind:'game',age:'War of the Ring',order:40,mins:0,desc:'A real-time strategy game based on the film adaptations.'},
+{id:'shadow-mordor',title:'Middle-earth: Shadow of Mordor',year:'2014',kind:'game',age:'Third Age · original game continuity',order:41,mins:0,desc:'An action game with an original story and the Nemesis system; not part of Tolkien’s book canon.'},
+{id:'shadow-war',title:'Middle-earth: Shadow of War',year:'2017',kind:'game',age:'Third Age · original game continuity',order:42,mins:0,desc:'The sequel to Shadow of Mordor, continuing its separate game continuity.'},
+{id:'third-age',title:'The Lord of the Rings: The Third Age',year:'2004',kind:'game',age:'Third Age · War of the Ring',order:43,mins:0,desc:'A turn-based role-playing game following an original group of characters alongside events from the film trilogy.'}
+ ];
+// This tracker is intentionally limited to films and television series.
+for(let i=entries.length-1;i>=0;i--){if(!['film','series','animation'].includes(entries[i].kind))entries.splice(i,1)}
+const labels={film:'Live-action film',series:'Television series',animation:'Animated film',book:'Book',game:'Video game',audio:'Radio & audio',stage:'Stage adaptation',other:'Other work'};
+// Storage is optional: the tracker remains usable if browser storage is blocked or unavailable.
+const progressStorage={
+  read(){try{const raw=window.localStorage.getItem('middleEarthDone');const parsed=raw?JSON.parse(raw):[];return Array.isArray(parsed)?parsed.filter(x=>typeof x==='string'):[]}catch(_){return []}},
+  write(ids){try{window.localStorage.setItem('middleEarthDone',JSON.stringify(ids));return true}catch(_){return false}},
+  clear(){try{window.localStorage.removeItem('middleEarthDone');return true}catch(_){return false}}
+};
+let done=new Set(progressStorage.read());let newlyMarkedId=null;let view='screen',hideAnime=true,hideDone=false,query='',sortMode='release';
+const road=document.getElementById('road');
+function groupName(e){if(view==='screen')return 'On-screen adaptations';if(view==='others')return e.kind==='audio'?'Radio & audio adaptations':'Video games';if(view==='books')return e.bookSection||'Books';if(e.kind==='game')return 'Games inspired by Middle-earth';if(e.kind==='audio')return 'Radio & audio adaptations';if(e.kind==='stage')return 'Stage & musical adaptations';if(e.kind==='series')return 'Television';if(e.kind==='animation')return 'Animated adaptations';return 'Other works'}
+function visible(e){if(!['film','series','animation'].includes(e.kind))return false;if(hideAnime&&e.kind==='animation')return false;if(hideDone&&done.has(e.id))return false;if(query&&!(`${e.title} ${e.year} ${e.age} ${e.desc}`).toLowerCase().includes(query))return false;return true}
+function orderedVisibleEntries(){return entries.filter(visible).sort((a,b)=>sortMode==='story'?a.order-b.order:(parseInt(a.year,10)||9999)-(parseInt(b.year,10)||9999))}
+function render(){update();let list=orderedVisibleEntries();let groups={};list.forEach(e=>(groups[groupName(e)]??=[]).push(e));const trackerControls=document.querySelector('.tracker-controls');road.innerHTML='';if(!list.length){road.innerHTML='<div class="empty">No entries found on this stretch of the road.</div>';if(trackerControls)road.append(trackerControls);return}let n=0;let controlsPlaced=false;for(const [g,items] of Object.entries(groups)){let head=document.createElement('div');head.className='section-title';head.innerHTML=`<h2>${g}</h2><div class="rule"></div><small>${items.length} ${items.length===1?'entry':'entries'}</small>`;if(!controlsPlaced&&trackerControls){road.append(trackerControls);controlsPlaced=true}road.append(head);items.forEach(e=>{n++;let el=document.createElement('article');el.className='item'+(done.has(e.id)?' done':'')+(newlyMarkedId===e.id?' just-marked':'');el.dataset.entry=e.id;el.innerHTML=`<div class="index">${String(n).padStart(2,'0')}</div><div><div class="type">${e.kind==='book'?'Book · First published '+e.year:labels[e.kind]+' · '+e.year}${e.upcoming?'<span class="tag">Upcoming</span>':''}${e.essential?'<span class="tag">Core journey</span>':''}${e.kind==='book'?`<span class="tag">${e.middleEarthStatus==='Mixed'?'Mixed':e.middleEarth?'Middle-earth':'Standalone'}</span>`:''}</div><div class="name">${e.title}</div><div class="meta">${e.kind==='book'?'Written / composed: '+e.composed:e.age}</div><div class="desc">${e.desc}</div>${e.kind==='series'&&e.episodes?`<div class="duration">${e.episodes} episodes</div>`:e.theatricalMins?`<div class="duration">Theatrical: ${Math.floor(e.theatricalMins/60)}h ${e.theatricalMins%60?e.theatricalMins%60+'m':''} · Extended: ${Math.floor(e.extendedMins/60)}h ${e.extendedMins%60?e.extendedMins%60+'m':''}</div>`:['animation'].includes(e.kind)&&e.mins?`<div class="duration">Runtime: ${Math.floor(e.mins/60)}h ${e.mins%60?e.mins%60+'m':''} · No extended edition</div>`:''}</div><span class="check" aria-hidden="true"><span class="tick-mark"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8.2 6.4 11.4 13 4.8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>`;el.setAttribute('role','button');el.setAttribute('tabindex','0');el.setAttribute('aria-pressed',String(done.has(e.id)));el.setAttribute('aria-label',(done.has(e.id)?'Mark as unwatched: ':'Mark as watched: ')+e.title);el.addEventListener('click',()=>toggle(e.id));el.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();toggle(e.id)}});road.append(el)})}newlyMarkedId=null}
+function toggle(id){if(done.has(id)){done.delete(id);newlyMarkedId=null}else{done.add(id);newlyMarkedId=id}progressStorage.write([...done]);render()}
+function update(){let total=entries.length,completed=entries.filter(e=>done.has(e.id)).length,pct=Math.round(completed/total*100),mins=entries.filter(e=>!done.has(e.id)).reduce((s,e)=>s+e.mins,0),core=entries.filter(e=>e.essential&&!done.has(e.id)).length,next=orderedVisibleEntries().find(e=>!done.has(e.id));document.getElementById('percent').textContent=pct+'%';document.getElementById('watched').textContent=completed+'/'+total;document.getElementById('remaining').textContent=mins?Math.round(mins/60):'0';document.getElementById('left').textContent=total-completed;document.getElementById('coreLeft').textContent=core;document.getElementById('progressArc').style.strokeDashoffset=(439.823*(1-pct/100)).toFixed(3);document.getElementById('nextTitle').textContent=next?next.title:'The journey is complete';document.getElementById('nextGo').disabled=!next;document.getElementById('nextGo').onclick=()=>{const targetEntry=orderedVisibleEntries().find(e=>!done.has(e.id));if(!targetEntry)return;const target=document.querySelector(`[data-entry="${targetEntry.id}"]`);if(target)target.scrollIntoView({behavior:'smooth',block:'center'})}}
+
+document.getElementById('showAnime').addEventListener('click',e=>{hideAnime=!hideAnime;e.currentTarget.classList.toggle('active',!hideAnime);e.currentTarget.setAttribute('aria-pressed',String(!hideAnime));e.currentTarget.textContent='Animated Films';render()});
+
+document.querySelectorAll('#sorters .filter').forEach(b=>b.addEventListener('click',()=>{sortMode=b.dataset.sort;document.querySelectorAll('#sorters .filter').forEach(x=>x.classList.toggle('active',x===b));render()}));
+document.getElementById('hideDone').addEventListener('click',e=>{hideDone=!hideDone;e.currentTarget.classList.toggle('active',hideDone);e.currentTarget.setAttribute('aria-pressed',String(hideDone));render()});
+document.getElementById('resetTracker').addEventListener('click',()=>{if(!done.size)return;if(!window.confirm('Reset all watched titles and clear your tracker progress?'))return;done.clear();progressStorage.clear();newlyMarkedId=null;render()});
+update();render();
+</script>
+<style>
+/* Restore the progress ring's smooth fill animation without re-enabling other transitions */
+.progress-value{
+  transition:stroke-dashoffset 1.15s cubic-bezier(.22,1,.36,1)!important;
+  will-change:stroke-dashoffset;
+}
+</style>
+
+
+<style>
+.tracker-controls{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.tracker-controls .controls-left,
+.tracker-controls .controls-right{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.tracker-controls .controls-right{margin-left:auto}
+.tracker-controls .filter,
+.tracker-controls .action{white-space:nowrap}
+footer .coffee-link{
+  display:inline-block;
+  margin-top:14px;
+  color:var(--gold2);
+  text-decoration:none;
+  border-bottom:1px solid transparent;
+  padding:3px 0;
+  letter-spacing:.08em;
+  transition:border-color .18s ease,color .18s ease;
+}
+footer .coffee-link:hover,
+footer .coffee-link:focus-visible{
+  color:#f1d9a4;
+  border-bottom-color:currentColor;
+  outline:none;
+}
+@media(max-width:560px){
+  .tracker-controls{justify-content:flex-start}
+  .tracker-controls .controls-right{margin-left:0}
+}
+</style>
+<style id="cross-device-compatibility">
+/* Comfortable safe-area spacing on modern iPhones and other edge-to-edge devices. */
+.wrap{padding-left:max(14px, env(safe-area-inset-left));padding-right:max(14px, env(safe-area-inset-right));}
+button,.item{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{min-height:40px}
+.item{min-width:0;overflow-wrap:anywhere}
+.item:focus-visible,button:focus-visible,.search:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.check{width:28px;height:28px}
+.check .tick-mark svg{pointer-events:none}
+@media(max-width:760px){
+  .tracker-controls{align-items:flex-start;gap:8px}
+  .tracker-controls .controls-left,.tracker-controls .controls-right{flex-wrap:wrap}
+  .tracker-controls .controls-right{margin-left:0}
+  .progress-card{min-width:0}
+  .up-next{min-width:0;flex-wrap:wrap}
+  .up-next strong{overflow-wrap:anywhere}
+}
+@media(max-width:420px){
+  .wrap{width:100%;padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+  .hero h1{font-size:clamp(32px,9.2vw,42px)!important}
+  .hero h1 .title-top,.hero h1 .title-bottom{white-space:normal!important}
+  .hero .eyebrow{font-size:9px;letter-spacing:.2em}
+  .item{grid-template-columns:27px minmax(0,1fr) 28px;gap:8px;padding:12px 9px}
+  .index{font-size:12px}
+  .name{font-size:13px;overflow-wrap:anywhere}
+  .type{font-size:8px;letter-spacing:.1em}
+  .tag{margin:3px 3px 0 0}
+  .up-next .eyebrow{white-space:normal}
+  .up-next button{margin-left:auto}
+  .section-title{gap:10px;align-items:center}
+  .section-title h2{font-size:clamp(15px,3.8vw,18px);letter-spacing:.04em;line-height:1.25;flex:1;min-width:0}
+  .section-title .rule{min-width:12px}
+  .section-title small{flex:0 0 auto;font-size:9px;letter-spacing:.09em;text-align:right;max-width:74px}
+}
+@media(hover:none){.item:hover,.check:hover,.tab:hover,.filter:hover{border-color:initial}}
+</style>
+</body></html>
+
+<style>
+/* Requested adjustment: slightly narrower progress section only */
+.progress-card{width:min(100%,860px)}
+</style>
+
+<style id="centered-entry-checkmark">
+/* Centre the checkmark independently of font metrics. */
+.check{position:relative;display:grid;place-items:center;line-height:0}
+.check .tick-mark{width:16px;height:16px;display:grid;place-items:center;line-height:0;text-align:center}
+.check .tick-mark svg{display:block;width:16px;height:16px;overflow:visible}
+</style>
